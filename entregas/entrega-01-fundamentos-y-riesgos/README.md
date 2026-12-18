@@ -12,6 +12,8 @@ Definir el escenario organizacional y establecer la base del análisis de seguri
 
 ## Documento de avance
 
+La propuesta de alcance y método para el escenario seleccionado está en [`DOCUMENTO/propuesta-entrega-01-lago-agrio.md`](./DOCUMENTO/propuesta-entrega-01-lago-agrio.md). Se basa en fuentes públicas municipales y distingue los datos observados de los supuestos por validar.
+
 El informe parcial de esta etapa deberá registrar:
 
 1. Contexto organizacional confirmado y supuestos claramente identificados.
@@ -32,7 +34,7 @@ El informe parcial de esta etapa deberá registrar:
 
 ## Estado
 
-**Pendiente de desarrollo.** El nombre y las características de la organización aún no están definidos. No completar datos del escenario hasta que sean acordados o comprobados. Esta carpeta contiene la planificación de la etapa, no resultados de actividades realizadas.
+**Pendiente de desarrollo.** Se eligió al Gobierno Autónomo Descentralizado Municipal de Lago Agrio como escenario académico. La información interna, las áreas, los usuarios y la arquitectura tecnológica no están confirmados. Esta carpeta contiene la planificación de la etapa, no resultados de actividades realizadas ni una auditoría del municipio.
 
 ## Continuidad
 

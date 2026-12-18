@@ -2,7 +2,7 @@
 
 Proyecto práctico-experimental de la asignatura **Seguridad Informática** (`UEA-L-UFPTI-015`) — **Universidad Estatal Amazónica (UEA)**, carrera de Ingeniería en Telecomunicaciones e Informática.
 
-> **Estado actual:** Estructura inicial y análisis de la guía completados. **Pendiente:** responder las preguntas iniciales del escenario organizacional, sin inventar datos, antes de iniciar la ejecución técnica.
+> **Estado actual:** Se eligió como escenario académico al Gobierno Autónomo Descentralizado Municipal de Lago Agrio. La caracterización técnica y los datos internos siguen pendientes de validación; no se han ejecutado pruebas ni auditorías.
 >
 > **Guía original:** [`documentacion/guia-practica/guia-practica-seguridad-informatica-uea.pdf`](./documentacion/guia-practica/guia-practica-seguridad-informatica-uea.pdf)
 
@@ -35,17 +35,36 @@ La guía PDF está guardada en `documentacion/guia-practica/`. El proyecto se or
 │       └── guia-practica-seguridad-informatica-uea.pdf
 ├── entregas/
 │   ├── entrega-01-fundamentos-y-riesgos/
+│   │   ├── DOCUMENTO/
+│   │   │   └── propuesta-entrega-01-lago-agrio.md
+│   │   ├── EVIDENCIA/
+│   │   ├── GUION-VIDEO/
+│   │   ├── PRESENTACION/
 │   │   └── README.md
 │   ├── entrega-02-seguridad-web/
+│   │   ├── DOCUMENTO/
+│   │   ├── EVIDENCIA/
+│   │   ├── GUION-VIDEO/
+│   │   ├── PRESENTACION/
 │   │   └── README.md
 │   ├── entrega-03-seguridad-bases-datos/
+│   │   ├── DOCUMENTO/
+│   │   ├── EVIDENCIA/
+│   │   ├── GUION-VIDEO/
+│   │   ├── PRESENTACION/
 │   │   └── README.md
 │   └── entrega-04-redes-y-propuesta-final/
+│       ├── DOCUMENTO/
+│       ├── EVIDENCIA/
+│       ├── GUION-VIDEO/
+│       ├── PRESENTACION/
 │       └── README.md
 └── README.md
 ```
 
-Las entregas y sus documentos de avance están inicialmente sin desarrollar. La siguiente etapa aprovechará y ampliará los resultados documentados en la anterior; los hallazgos, evidencias y datos del escenario se incorporarán cuando se confirmen o realicen.
+La [propuesta de trabajo para la Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/DOCUMENTO/propuesta-entrega-01-lago-agrio.md) usa fuentes públicas del municipio y del portal LOTAIP. Las entregas y sus documentos de avance siguen pendientes de desarrollo. La siguiente etapa aprovechará y ampliará los resultados documentados en la anterior; los hallazgos, evidencias y datos internos del escenario se incorporarán únicamente cuando se confirmen o realicen.
+
+**Límite de la consulta:** al revisar el portal LOTAIP el 18 de diciembre de 2026, se encontró el archivo del período fiscal 2025, pero no un archivo LOTAIP de 2026 ni documentos específicos de octubre de 2026. No se deben presentar datos de 2025 como si fueran de octubre de 2026.
 
 ---
 
@@ -128,15 +147,21 @@ Carpeta prevista: `entregas/entrega-04-redes-y-propuesta-final/`
 
 ---
 
-## 5. Datos Pendientes por Definir (No Inventados)
+## 5. Datos Confirmados y Pendientes
 
-Antes de ejecutar las fases, deben resolverse estas preguntas:
+### Confirmado para el escenario académico
 
-- [ ] **¿Cuál será el nombre de la empresa u organización** (real autorizada o ficticia) y su sector?
-- [ ] **¿Cuál es su actividad principal y ubicación o contexto?**
-- [ ] **¿Cuál es el número aproximado de usuarios** y qué **áreas o departamentos** existen?
-- [ ] **¿Qué servicios tecnológicos, sistemas de información, aplicación web y base de datos** forman parte del escenario?
-- [ ] **¿La modalidad de trabajo será individual o grupal** (máximo 3 personas) y quiénes integran el equipo?
-- [ ] **¿Qué herramientas de la tabla anterior se seleccionarán** según la disponibilidad de laboratorio y equipo?
+- Organización elegida: **Gobierno Autónomo Descentralizado Municipal de Lago Agrio (GADMLA)**.
+- Ubicación general seleccionada: **cantón Lago Agrio, provincia de Sucumbíos**.
+- Fuentes públicas iniciales: [sitio municipal](https://www.lagoagrio.gob.ec/) y [portal LOTAIP](https://lotaip.lagoagrio.gob.ec/lotaip/).
 
-La organización, sus activos, resultados y configuraciones se documentarán únicamente después de confirmar el escenario y realizar las actividades correspondientes.
+### Pendiente de confirmar o investigar con autorización
+
+- [ ] Áreas, número de usuarios, responsables y procesos internos.
+- [ ] Sistemas, aplicación web, base de datos, redes, proveedores y controles internos reales.
+- [ ] Autorización para entrevistas o acceso a información no pública; sin autorización, limitarse a fuentes públicas y supuestos académicos.
+- [ ] Modalidad individual o grupal (máximo 3 personas) e integrantes.
+- [ ] Herramientas disponibles para el diagrama y las actividades posteriores.
+- [ ] Publicación del archivo LOTAIP del período 2026; en la consulta del 18 de diciembre de 2026 no se encontró la página anual ni documentos de octubre de ese año.
+
+La [propuesta de la Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/DOCUMENTO/propuesta-entrega-01-lago-agrio.md) detalla el alcance inicial, los activos candidatos, las preguntas pendientes y los límites éticos. No describe vulnerabilidades ni controles del municipio como hechos comprobados.
