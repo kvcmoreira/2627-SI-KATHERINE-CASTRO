@@ -12,7 +12,14 @@ Definir el escenario organizacional y establecer la base del análisis de seguri
 
 ## Documento de avance
 
-La propuesta de alcance y método para el escenario seleccionado está en [`DOCUMENTO/propuesta-entrega-01-lago-agrio.md`](./DOCUMENTO/propuesta-entrega-01-lago-agrio.md). Se basa en fuentes públicas municipales y distingue los datos observados de los supuestos por validar.
+La [propuesta de alcance y método](./DOCUMENTO/propuesta-entrega-01-lago-agrio.md) se está desarrollando con fuentes públicas municipales. Los primeros documentos de avance son:
+
+- [Avance de la Entrega 01](./DOCUMENTO/avance-entrega-01.md)
+- [Diagrama conceptual](./DOCUMENTO/diagrama-contexto.md)
+- [Inventario preliminar de activos](./DOCUMENTO/inventario-activos.md)
+- [Fundamentos y controles recomendados](./DOCUMENTO/fundamentos-y-controles.md)
+- [Matriz preliminar de riesgos](./DOCUMENTO/matriz-riesgos-preliminar.md)
+- [Registro de fuentes](./EVIDENCIA/registro-fuentes.md)
 
 El informe parcial de esta etapa deberá registrar:
 
@@ -34,7 +41,7 @@ El informe parcial de esta etapa deberá registrar:
 
 ## Estado
 
-**Pendiente de desarrollo.** Se eligió al Gobierno Autónomo Descentralizado Municipal de Lago Agrio como escenario académico. La información interna, las áreas, los usuarios y la arquitectura tecnológica no están confirmados. Esta carpeta contiene la planificación de la etapa, no resultados de actividades realizadas ni una auditoría del municipio.
+**En desarrollo documental.** Se eligió al Gobierno Autónomo Descentralizado Municipal de Lago Agrio como escenario académico. Los documentos iniciales se basan en fuentes públicas; la información interna, las áreas, los usuarios y la arquitectura tecnológica no están confirmados. No se han realizado pruebas ni una auditoría del municipio.
 
 ## Continuidad
 

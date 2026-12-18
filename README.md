@@ -2,7 +2,7 @@
 
 Proyecto práctico-experimental de la asignatura **Seguridad Informática** (`UEA-L-UFPTI-015`) — **Universidad Estatal Amazónica (UEA)**, carrera de Ingeniería en Telecomunicaciones e Informática.
 
-> **Estado actual:** Se eligió como escenario académico al Gobierno Autónomo Descentralizado Municipal de Lago Agrio. La caracterización técnica y los datos internos siguen pendientes de validación; no se han ejecutado pruebas ni auditorías.
+> **Estado actual:** Se eligió como escenario académico al Gobierno Autónomo Descentralizado Municipal de Lago Agrio y comenzó el avance documental de la Entrega 01 con fuentes públicas. Los datos internos siguen pendientes de validación; no se han ejecutado pruebas ni auditorías.
 >
 > **Guía original:** [`documentacion/guia-practica/guia-practica-seguridad-informatica-uea.pdf`](./documentacion/guia-practica/guia-practica-seguridad-informatica-uea.pdf)
 
@@ -36,8 +36,14 @@ La guía PDF está guardada en `documentacion/guia-practica/`. El proyecto se or
 ├── entregas/
 │   ├── entrega-01-fundamentos-y-riesgos/
 │   │   ├── DOCUMENTO/
+│   │   │   ├── avance-entrega-01.md
+│   │   │   ├── diagrama-contexto.md
+│   │   │   ├── inventario-activos.md
+│   │   │   ├── fundamentos-y-controles.md
+│   │   │   ├── matriz-riesgos-preliminar.md
 │   │   │   └── propuesta-entrega-01-lago-agrio.md
 │   │   ├── EVIDENCIA/
+│   │   │   └── registro-fuentes.md
 │   │   ├── GUION-VIDEO/
 │   │   ├── PRESENTACION/
 │   │   └── README.md
@@ -62,7 +68,7 @@ La guía PDF está guardada en `documentacion/guia-practica/`. El proyecto se or
 └── README.md
 ```
 
-La [propuesta de trabajo para la Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/DOCUMENTO/propuesta-entrega-01-lago-agrio.md) usa fuentes públicas del municipio y del portal LOTAIP. Las entregas y sus documentos de avance siguen pendientes de desarrollo. La siguiente etapa aprovechará y ampliará los resultados documentados en la anterior; los hallazgos, evidencias y datos internos del escenario se incorporarán únicamente cuando se confirmen o realicen.
+La [propuesta de trabajo](./entregas/entrega-01-fundamentos-y-riesgos/DOCUMENTO/propuesta-entrega-01-lago-agrio.md) y el [avance documental de la Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/DOCUMENTO/avance-entrega-01.md) usan fuentes públicas del municipio y del portal LOTAIP. Los documentos son preliminares y distinguen hechos observados de supuestos por validar. La siguiente etapa aprovechará y ampliará los resultados confirmados; los hallazgos, evidencias y datos internos solo se incorporarán cuando se confirmen o realicen.
 
 **Límite de la consulta:** al revisar el portal LOTAIP el 18 de diciembre de 2026, se encontró el archivo del período fiscal 2025, pero no un archivo LOTAIP de 2026 ni documentos específicos de octubre de 2026. No se deben presentar datos de 2025 como si fueran de octubre de 2026.
 
