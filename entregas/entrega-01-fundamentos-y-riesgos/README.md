@@ -12,14 +12,18 @@ Definir el escenario organizacional y establecer la base del análisis de seguri
 
 ## Documento de avance
 
-La [propuesta de alcance y método](./DOCUMENTO/propuesta-entrega-01-lago-agrio.md) se está desarrollando con fuentes públicas municipales. Los primeros documentos de avance son:
+La [propuesta de alcance y método](./DOCUMENTO/propuesta-entrega-01-lago-agrio.md) se está desarrollando con fuentes públicas municipales. Los documentos de avance son:
 
 - [Avance de la Entrega 01](./DOCUMENTO/avance-entrega-01.md)
+- [Informe de avance](./DOCUMENTO/informe-entrega-01.md)
 - [Diagrama conceptual](./DOCUMENTO/diagrama-contexto.md)
 - [Inventario preliminar de activos](./DOCUMENTO/inventario-activos.md)
 - [Fundamentos y controles recomendados](./DOCUMENTO/fundamentos-y-controles.md)
 - [Matriz preliminar de riesgos](./DOCUMENTO/matriz-riesgos-preliminar.md)
 - [Registro de fuentes](./EVIDENCIA/registro-fuentes.md)
+- [Inventario en CSV](./EVIDENCIA/inventario-activos.csv) · [Matriz de riesgos en CSV](./EVIDENCIA/matriz-riesgos.csv)
+- [Diagrama editable Draw.io](./EVIDENCIA/diagrama-contexto.drawio)
+- [Presentación editable en Markdown](./PRESENTACION/presentacion-avance-01.md) · [PDF preliminar](./PRESENTACION/presentacion-avance-01.pdf) · [Guion de exposición](./GUION-VIDEO/guion-exposicion-avance-01.md)
 
 El informe parcial de esta etapa deberá registrar:
 
@@ -41,7 +45,12 @@ El informe parcial de esta etapa deberá registrar:
 
 ## Estado
 
-**En desarrollo documental.** Se eligió al Gobierno Autónomo Descentralizado Municipal de Lago Agrio como escenario académico. Los documentos iniciales se basan en fuentes públicas; la información interna, las áreas, los usuarios y la arquitectura tecnológica no están confirmados. No se han realizado pruebas ni una auditoría del municipio.
+**En desarrollo documental.** Se eligió al Gobierno Autónomo Descentralizado Municipal de Lago Agrio como escenario académico. Los documentos y anexos son borradores basados en fuentes públicas; la información interna, las áreas, los usuarios y la arquitectura tecnológica no están confirmados. No se han realizado pruebas ni una auditoría del municipio. El PDF de presentación es preliminar y el informe aún debe revisarse antes de entregarlo.
+
+## Video de exposición
+
+**Estado:** pendiente de grabación; el guion no constituye evidencia audiovisual.<br>
+**Enlace:** pendiente de subir el video y comprobar los permisos de visualización del docente.
 
 ## Continuidad
 

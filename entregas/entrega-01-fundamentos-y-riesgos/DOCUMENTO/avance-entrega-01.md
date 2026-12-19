@@ -50,11 +50,15 @@ La consulta del portal LOTAIP no encontró un archivo anual 2026 ni documentos e
 ## 5. Documentos de trabajo
 
 - [Propuesta de trabajo](./propuesta-entrega-01-lago-agrio.md)
+- [Informe de avance](./informe-entrega-01.md)
 - [Diagrama conceptual del escenario](./diagrama-contexto.md)
 - [Inventario preliminar de activos](./inventario-activos.md)
 - [Fundamentos y controles recomendados](./fundamentos-y-controles.md)
 - [Matriz preliminar de riesgos](./matriz-riesgos-preliminar.md)
 - [Registro de fuentes consultadas](../EVIDENCIA/registro-fuentes.md)
+- [Inventario CSV](../EVIDENCIA/inventario-activos.csv) y [matriz de riesgos CSV](../EVIDENCIA/matriz-riesgos.csv)
+- [Diagrama editable Draw.io](../EVIDENCIA/diagrama-contexto.drawio)
+- [Borrador de presentación](../PRESENTACION/presentacion-avance-01.md) y [guion de exposición](../GUION-VIDEO/guion-exposicion-avance-01.md)
 
 ## 6. Próximos pasos
 

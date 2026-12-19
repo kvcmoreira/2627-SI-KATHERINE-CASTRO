@@ -37,15 +37,21 @@ La guía PDF está guardada en `documentacion/guia-practica/`. El proyecto se or
 │   ├── entrega-01-fundamentos-y-riesgos/
 │   │   ├── DOCUMENTO/
 │   │   │   ├── avance-entrega-01.md
+│   │   │   ├── informe-entrega-01.md
 │   │   │   ├── diagrama-contexto.md
 │   │   │   ├── inventario-activos.md
 │   │   │   ├── fundamentos-y-controles.md
 │   │   │   ├── matriz-riesgos-preliminar.md
 │   │   │   └── propuesta-entrega-01-lago-agrio.md
 │   │   ├── EVIDENCIA/
-│   │   │   └── registro-fuentes.md
+│   │   │   ├── registro-fuentes.md
+│   │   │   ├── inventario-activos.csv
+│   │   │   ├── matriz-riesgos.csv
+│   │   │   └── diagrama-contexto.drawio
 │   │   ├── GUION-VIDEO/
+│   │   │   └── guion-exposicion-avance-01.md
 │   │   ├── PRESENTACION/
+│   │   │   └── presentacion-avance-01.md
 │   │   └── README.md
 │   ├── entrega-02-seguridad-web/
 │   │   ├── DOCUMENTO/
@@ -69,6 +75,8 @@ La guía PDF está guardada en `documentacion/guia-practica/`. El proyecto se or
 ```
 
 La [propuesta de trabajo](./entregas/entrega-01-fundamentos-y-riesgos/DOCUMENTO/propuesta-entrega-01-lago-agrio.md) y el [avance documental de la Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/DOCUMENTO/avance-entrega-01.md) usan fuentes públicas del municipio y del portal LOTAIP. Los documentos son preliminares y distinguen hechos observados de supuestos por validar. La siguiente etapa aprovechará y ampliará los resultados confirmados; los hallazgos, evidencias y datos internos solo se incorporarán cuando se confirmen o realicen.
+
+Productos editables añadidos para preparar la revisión: [informe de avance](./entregas/entrega-01-fundamentos-y-riesgos/DOCUMENTO/informe-entrega-01.md), [presentación Markdown](./entregas/entrega-01-fundamentos-y-riesgos/PRESENTACION/presentacion-avance-01.md), [PDF preliminar de la presentación](./entregas/entrega-01-fundamentos-y-riesgos/PRESENTACION/presentacion-avance-01.pdf), [guion de exposición](./entregas/entrega-01-fundamentos-y-riesgos/GUION-VIDEO/guion-exposicion-avance-01.md), [inventario CSV](./entregas/entrega-01-fundamentos-y-riesgos/EVIDENCIA/inventario-activos.csv), [matriz CSV](./entregas/entrega-01-fundamentos-y-riesgos/EVIDENCIA/matriz-riesgos.csv) y [diagrama Draw.io](./entregas/entrega-01-fundamentos-y-riesgos/EVIDENCIA/diagrama-contexto.drawio). Son borradores originales adaptados al escenario del proyecto y requieren revisión; no se generó un archivo PowerPoint.
 
 **Límite de la consulta:** al revisar el portal LOTAIP el 18 de diciembre de 2026, se encontró el archivo del período fiscal 2025, pero no un archivo LOTAIP de 2026 ni documentos específicos de octubre de 2026. No se deben presentar datos de 2025 como si fueran de octubre de 2026.
 
