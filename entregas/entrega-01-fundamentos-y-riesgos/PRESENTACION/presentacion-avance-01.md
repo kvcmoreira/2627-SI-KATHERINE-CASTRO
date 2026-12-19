@@ -4,20 +4,15 @@ theme: default
 paginate: true
 ---
 
-# Presentación — Avance de la Entrega 01
+# Universidad Estatal Amazónica
 
-**Escenario:** Gobierno Autónomo Descentralizado Municipal de Lago Agrio
-**Estado:** borrador de contenido editable; no es un archivo PowerPoint ni una exposición grabada.
+## Seguridad Informática — Guía de Prácticas #01
 
----
-
-## Diapositiva 1 — Portada
-
-- Universidad Estatal Amazónica
-- Seguridad Informática (`UEA-L-UFPTI-015`)
-- Guía de Prácticas #01 — Entrega 01
-- Fundamentos, contexto documental y riesgos preliminares
-- Estudiante(s), docente y fecha: completar antes de presentar
+**Entrega 01:** Fundamentos y riesgos<br>
+**Escenario académico:** Gobierno Autónomo Descentralizado Municipal de Lago Agrio<br>
+**Estudiante(s):** completar antes de presentar<br>
+**Docente:** completar antes de presentar<br>
+**Estado:** versión preliminar para revisión académica.
 
 ---
 
@@ -43,10 +38,17 @@ paginate: true
 
 ## Diapositiva 4 — Modelo conceptual
 
-- Insertar o recrear el [diagrama de contexto editable](../EVIDENCIA/diagrama-contexto.drawio).
-- Líneas continuas: canales y contenido público observados.
-- Líneas discontinuas: tratamiento, infraestructura o responsabilidades por validar.
-- No representa servidores, bases de datos ni flujos internos reales.
+```text
+Ciudadanía
+  ├─ consulta → Portal institucional → información pública
+  ├─ consulta → Portal LOTAIP → documentos publicados
+  ├─ envía → Contacto - - → tratamiento no confirmado
+  └─ usa → Buzón - - → tratamiento no confirmado
+
+Personal administrador - - → portales (función por confirmar)
+```
+
+Las líneas discontinuas representan incógnitas, no flujos internos verificados. El [diagrama editable](../EVIDENCIA/diagrama-contexto.drawio) conserva el detalle conceptual.
 
 ---
 
@@ -82,17 +84,24 @@ paginate: true
 
 ---
 
-## Diapositiva 8 — Conclusiones y siguientes pasos
+## Diapositiva 8 — Conclusiones
 
 - Las fuentes públicas sirven para delimitar el análisis, no para inferir la infraestructura.
 - Los riesgos son escenarios académicos, no hallazgos.
-- Completar identidad académica y revisar el informe antes de entregar.
-- Confirmar si el trabajo seguirá con fuentes públicas o si se autoriza validar información.
-- Actualizar la consulta LOTAIP antes del cierre.
+- No se realizaron pruebas técnicas ni auditorías.
 
 ---
 
-## Diapositiva 9 — Fuentes
+## Diapositiva 9 — Siguientes pasos
+
+- Completar los datos académicos y revisar el informe.
+- Elegir un servicio público como caso transversal.
+- Confirmar autorización antes de validar información interna.
+- Consultar nuevamente el portal LOTAIP antes del cierre.
+
+---
+
+## Diapositiva 10 — Fuentes
 
 - [Registro de fuentes y límites](../EVIDENCIA/registro-fuentes.md).
 - Sitio institucional del [GAD Municipal de Lago Agrio](https://www.lagoagrio.gob.ec/).
